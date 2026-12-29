@@ -5,7 +5,7 @@ These cards use the [GitHub GraphQL API](https://docs.github.com/en/graphql). Th
 | Metric | Count | Scope |
 | --- | ---: | --- |
 | Public repositories | 13 | All public repositories I own, including forks and this profile. |
-| Commits | 102 | Commits attributed to my GitHub account on the default branches of my public repositories, excluding forks. |
+| Commits | 103 | Commits attributed to my GitHub account on the default branches of my public repositories, excluding forks. |
 | Pull requests | 1 | Public pull requests I opened across GitHub, in any state. |
 | Releases | 7 | Releases in my public repositories, excluding forks. |
 | Stars earned | 0 | Stars on my public repositories, excluding forks. |
