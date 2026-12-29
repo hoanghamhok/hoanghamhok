@@ -1,14 +1,14 @@
-# Quán phở bên kia đường
+# The Phở Shop Across the Street
 
-[![Một đêm mưa bên cửa sổ](../assets/rain.webp)](rain.js)
+[![A desk by a rainy window with a phở shop across the street](../assets/rain.webp)](rain.js)
 
-Mở `index.html` trong trình duyệt để xem cảnh động. Không cần cài thư viện. Thêm `?still` vào cuối địa chỉ để dừng ở khung hình thứ 15.
+Open `index.html` in a browser to watch the animation. It runs without any dependencies. Add `?still` to the URL to pause on frame 15.
 
-Cảnh được vẽ trên Canvas 320 × 112 rồi phóng to 4 lần. Mỗi vòng kéo dài 8 giây, gồm 96 khung hình. Các lớp nằm trong [rain.js](rain.js).
+The scene loops every eight seconds. Each of the 96 frames starts on a 320 × 112 canvas and scales up to four times its original size. Four functions in [rain.js](rain.js) draw the scene.
 
-- `skyline` vẽ phố, biển phở và mưa ngoài trời.
-- `room` vẽ cửa sổ, giọt nước trên kính và căn phòng.
-- `furniture` vẽ đèn, màn hình CRT và cốc mì.
-- `listener` vẽ người ngồi bên bàn.
+- `skyline` draws the street, the phở sign and the falling rain.
+- `room` adds the room, the window frame and the drops on the glass.
+- `furniture` draws the desk lamp, CRT monitor and cup of noodles.
+- `listener` draws the person at the desk.
 
-Mỗi khung hình dùng cùng một hạt giống ngẫu nhiên để nhà cửa và dây điện đứng yên khi mưa rơi. Thử gọi `paint(0.5)` trong Console ở chế độ ảnh tĩnh để xem cảnh ở giây thứ tư.
+Each frame starts with the same random seed so the buildings and wires stay put as the rain falls. To see the scene four seconds into the loop, open the still version and run `paint(0.5)` in the browser console.
