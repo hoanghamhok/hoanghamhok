@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="248" viewBox="-2 -3 400 248" role="img" aria-labelledby="title desc">
 <title id="title">GitHub Stats</title>
-<desc id="desc">Public repositories 13, Commits 104, Pull requests 1, Releases 7, Stars earned 0</desc>
+<desc id="desc">Public repositories 11, Commits 100, Pull requests 1, Releases 2, Stars earned 0</desc>
 <defs><clipPath id="frame"><rect width="396" height="242" rx="8"/></clipPath></defs>
 <g clip-path="url(#frame)">
 <rect width="396" height="242" fill="#152338"/>
@@ -28,12 +28,12 @@
 <path fill="#f69851" d="M8 1h1v1h-1ZM2 2h10v1h-10ZM1 3h8v1h-8ZM11 3h1v1h-1ZM1 4h2v1h-2ZM1 5h1v1h-1ZM1 6h1v1h-1ZM12 6h1v1h-1ZM1 7h1v1h-1ZM12 7h1v1h-1ZM1 8h1v1h-1ZM12 8h1v1h-1ZM11 9h2v1h-2ZM1 10h11v1h-11Z"/></g>
 <text x="54" y="88" font-size="15" fill="#e0ebf7" text-anchor="start" font-weight="500">Public repositories</text>
 <path d="M237 85H345" stroke="#445973" stroke-dasharray="2 5" stroke-width="2"/>
-<text x="375" y="88" font-size="17" fill="#ffcd72" text-anchor="end" font-weight="700">13</text>
+<text x="375" y="88" font-size="17" fill="#ffcd72" text-anchor="end" font-weight="700">11</text>
 <g transform="translate(20 106) scale(1.65)"><path fill="#70e7c0" d="M5 1h3v1h-3ZM4 2h5v1h-5ZM3 3h2v1h-2ZM8 3h2v1h-2ZM1 4h4v1h-4ZM8 4h4v1h-4ZM0 5h5v1h-5ZM8 5h5v1h-5ZM4 6h1v1h-1ZM8 6h1v1h-1ZM4 7h5v1h-5ZM6 8h2v1h-2Z"/>
 <path fill="#39a7a4" d="M3 6h1v1h-1ZM9 6h1v1h-1ZM3 7h1v1h-1ZM9 7h1v1h-1ZM4 8h2v1h-2ZM8 8h1v1h-1ZM5 9h3v1h-3Z"/></g>
 <text x="54" y="120" font-size="15" fill="#e0ebf7" text-anchor="start" font-weight="500">Commits</text>
 <path d="M129 117H335" stroke="#445973" stroke-dasharray="2 5" stroke-width="2"/>
-<text x="375" y="120" font-size="17" fill="#70e7c0" text-anchor="end" font-weight="700">104</text>
+<text x="375" y="120" font-size="17" fill="#70e7c0" text-anchor="end" font-weight="700">100</text>
 <g transform="translate(20 138) scale(1.65)"><path fill="#bfabfc" d="M1 0h3v1h-3ZM8 0h1v1h-1ZM0 1h1v1h-1ZM4 1h1v1h-1ZM7 1h2v1h-2ZM0 2h1v1h-1ZM4 2h1v1h-1ZM6 2h6v1h-6ZM1 3h3v1h-3ZM7 3h2v1h-2ZM11 3h2v1h-2ZM2 4h1v1h-1ZM8 4h1v1h-1ZM11 4h2v1h-2ZM2 5h1v1h-1ZM11 5h2v1h-2ZM2 6h1v1h-1ZM11 6h2v1h-2ZM1 7h3v1h-3ZM10 7h3v1h-3ZM0 8h1v1h-1ZM4 8h1v1h-1ZM9 8h1v1h-1ZM12 8h1v1h-1ZM0 9h1v1h-1ZM4 9h1v1h-1ZM9 9h1v1h-1ZM12 9h1v1h-1ZM1 10h3v1h-3ZM10 10h2v1h-2Z"/></g>
 <text x="54" y="152" font-size="15" fill="#e0ebf7" text-anchor="start" font-weight="500">Pull requests</text>
 <path d="M183 149H355" stroke="#445973" stroke-dasharray="2 5" stroke-width="2"/>
@@ -48,7 +48,7 @@
 <path fill="#f69851" d="M1 9h1v1h-1ZM0 10h2v1h-2Z"/></g>
 <text x="54" y="184" font-size="15" fill="#e0ebf7" text-anchor="start" font-weight="500">Releases</text>
 <path d="M138 181H355" stroke="#445973" stroke-dasharray="2 5" stroke-width="2"/>
-<text x="375" y="184" font-size="17" fill="#fa8871" text-anchor="end" font-weight="700">7</text>
+<text x="375" y="184" font-size="17" fill="#fa8871" text-anchor="end" font-weight="700">2</text>
 <g transform="translate(20 202) scale(1.65)"><path fill="#fff3c2" d="M6 0h1v1h-1ZM5 1h1v1h-1ZM7 1h1v1h-1ZM5 2h1v1h-1ZM7 2h1v1h-1ZM4 3h1v1h-1ZM1 4h3v1h-3ZM10 4h2v1h-2Z"/>
 <path fill="#ffcd72" d="M6 1h1v1h-1ZM6 2h1v1h-1ZM5 3h4v1h-4ZM4 4h6v1h-6ZM2 5h9v1h-9ZM3 6h6v1h-6ZM3 7h6v1h-6ZM3 8h3v1h-3ZM7 8h3v1h-3ZM3 9h1v1h-1ZM9 9h1v1h-1Z"/>
 <path fill="#f69851" d="M9 6h1v1h-1ZM9 7h1v1h-1ZM2 8h1v1h-1ZM6 8h1v1h-1ZM10 8h1v1h-1ZM2 9h1v1h-1ZM4 9h2v1h-2ZM7 9h2v1h-2ZM10 9h1v1h-1ZM2 10h2v1h-2ZM9 10h2v1h-2Z"/></g>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="248" viewBox="-2 -3 400 248" role="img" aria-labelledby="title desc">
 <title id="title">Top Languages</title>
-<desc id="desc">Python 36.8%, Jupyter Notebook 36.5%, TypeScript 14.9%, HTML 3.8%, CSS 2.3%, Other 5.7%</desc>
+<desc id="desc">Jupyter Notebook 40.5%, Python 32.5%, TypeScript 16.5%, HTML 3.5%, CSS 1.7%, Other 5.3%</desc>
 <defs><clipPath id="frame"><rect width="396" height="242" rx="8"/></clipPath></defs>
 <g clip-path="url(#frame)">
 <rect width="396" height="242" fill="#152338"/>
@@ -26,35 +26,35 @@
 </g>
 <g font-family="Consolas, Liberation Mono, Menlo, monospace">
 <rect x="18" y="76" width="9" height="9" fill="#75d6ff"/>
-<text x="36" y="85" font-size="14.5" fill="#e0ebf7" text-anchor="start" font-weight="500">Python</text>
+<text x="36" y="85" font-size="14.5" fill="#e0ebf7" text-anchor="start" font-weight="500">Jupyter Notebook</text>
 <path d="M192 81h126" stroke="#2b4058" stroke-dasharray="5 1" stroke-width="10"/>
 <path d="M192 81h126" stroke="#75d6ff" stroke-dasharray="5 1" stroke-width="10"/>
-<text x="377" y="85" font-size="14" fill="#75d6ff" text-anchor="end" font-weight="700">36.8%</text>
+<text x="377" y="85" font-size="14" fill="#75d6ff" text-anchor="end" font-weight="700">40.5%</text>
 <rect x="18" y="103" width="9" height="9" fill="#ffc174"/>
-<text x="36" y="112" font-size="14.5" fill="#e0ebf7" text-anchor="start" font-weight="500">Jupyter Notebook</text>
+<text x="36" y="112" font-size="14.5" fill="#e0ebf7" text-anchor="start" font-weight="500">Python</text>
 <path d="M192 108h126" stroke="#2b4058" stroke-dasharray="5 1" stroke-width="10"/>
-<path d="M192 108h126" stroke="#ffc174" stroke-dasharray="5 1" stroke-width="10"/>
-<text x="377" y="112" font-size="14" fill="#ffc174" text-anchor="end" font-weight="700">36.5%</text>
+<path d="M192 108h102" stroke="#ffc174" stroke-dasharray="5 1" stroke-width="10"/>
+<text x="377" y="112" font-size="14" fill="#ffc174" text-anchor="end" font-weight="700">32.5%</text>
 <rect x="18" y="130" width="9" height="9" fill="#b79cee"/>
 <text x="36" y="139" font-size="14.5" fill="#e0ebf7" text-anchor="start" font-weight="500">TypeScript</text>
 <path d="M192 135h126" stroke="#2b4058" stroke-dasharray="5 1" stroke-width="10"/>
 <path d="M192 135h54" stroke="#b79cee" stroke-dasharray="5 1" stroke-width="10"/>
-<text x="377" y="139" font-size="14" fill="#b79cee" text-anchor="end" font-weight="700">14.9%</text>
+<text x="377" y="139" font-size="14" fill="#b79cee" text-anchor="end" font-weight="700">16.5%</text>
 <rect x="18" y="157" width="9" height="9" fill="#7ce1bb"/>
 <text x="36" y="166" font-size="14.5" fill="#e0ebf7" text-anchor="start" font-weight="500">HTML</text>
 <path d="M192 162h126" stroke="#2b4058" stroke-dasharray="5 1" stroke-width="10"/>
 <path d="M192 162h12" stroke="#7ce1bb" stroke-dasharray="5 1" stroke-width="10"/>
-<text x="377" y="166" font-size="14" fill="#7ce1bb" text-anchor="end" font-weight="700">3.8%</text>
+<text x="377" y="166" font-size="14" fill="#7ce1bb" text-anchor="end" font-weight="700">3.5%</text>
 <rect x="18" y="184" width="9" height="9" fill="#ff8a87"/>
 <text x="36" y="193" font-size="14.5" fill="#e0ebf7" text-anchor="start" font-weight="500">CSS</text>
 <path d="M192 189h126" stroke="#2b4058" stroke-dasharray="5 1" stroke-width="10"/>
 <path d="M192 189h6" stroke="#ff8a87" stroke-dasharray="5 1" stroke-width="10"/>
-<text x="377" y="193" font-size="14" fill="#ff8a87" text-anchor="end" font-weight="700">2.3%</text>
+<text x="377" y="193" font-size="14" fill="#ff8a87" text-anchor="end" font-weight="700">1.7%</text>
 <rect x="18" y="211" width="9" height="9" fill="#8fa8c5"/>
 <text x="36" y="220" font-size="14.5" fill="#e0ebf7" text-anchor="start" font-weight="500">Other</text>
 <path d="M192 216h126" stroke="#2b4058" stroke-dasharray="5 1" stroke-width="10"/>
 <path d="M192 216h18" stroke="#8fa8c5" stroke-dasharray="5 1" stroke-width="10"/>
-<text x="377" y="220" font-size="14" fill="#8fa8c5" text-anchor="end" font-weight="700">5.7%</text>
+<text x="377" y="220" font-size="14" fill="#8fa8c5" text-anchor="end" font-weight="700">5.3%</text>
 </g></g>
 <rect x=".5" y=".5" width="395" height="241" rx="8" fill="none" stroke="#3a5069"/>
 </svg>
