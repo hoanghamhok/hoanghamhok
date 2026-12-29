@@ -18,9 +18,8 @@
 <p><img src="./assets/tools/python.svg" height="38" alt="Python"> <img src="./assets/tools/sql.svg" height="38" alt="SQL"> <img src="./assets/tools/pytorch.svg" height="38" alt="PyTorch"> <img src="./assets/tools/opencv.svg" height="38" alt="OpenCV"> <img src="./assets/tools/postgres.svg" height="38" alt="Postgres"> <img src="./assets/tools/dbt.svg" height="38" alt="dbt"> <img src="./assets/tools/airflow.svg" height="38" alt="Airflow"> <img src="./assets/tools/docker.svg" height="38" alt="Docker"> <img src="./assets/tools/fastapi.svg" height="38" alt="FastAPI"></p>
 
 <p align="center">
-  <a href="https://github.com/hoanghamhok/hoanghamhok/tree/main/stats#github-stats"><img src="./assets/github-stats.svg" width="396" alt="GitHub Stats — public repositories, commits, pull requests, releases and stars"></a>
-  &nbsp;
-  <a href="https://github.com/hoanghamhok/hoanghamhok/tree/main/stats#top-languages"><img src="./assets/top-languages.svg" width="396" alt="Top Languages — share of bytes across public projects, excluding forks and this profile"></a>
+  <a href="https://github.com/hoanghamhok/hoanghamhok/tree/main/stats#github-stats"><img src="./assets/github-stats.svg" width="400" alt="GitHub Stats — public repositories, commits, pull requests, releases and stars"></a>
+  <a href="https://github.com/hoanghamhok/hoanghamhok/tree/main/stats#top-languages"><img src="./assets/top-languages.svg" width="400" alt="Top Languages — share of bytes across public projects, excluding forks and this profile"></a>
 </p>
 
 <h2><img src="./assets/files.svg" width="26" height="26" align="absmiddle" alt=""> &nbsp;Selected projects</h2>

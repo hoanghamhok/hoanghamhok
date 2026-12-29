@@ -31,7 +31,7 @@ function text(x, y, value, color = "#e0ebf7", size = 15, side = "start") {
 }
 function card(kind, name, sprite, description, rows) {
   return [
-    '<svg xmlns="http://www.w3.org/2000/svg" width="396" height="242" viewBox="0 0 396 242" role="img" aria-labelledby="title desc">',
+    '<svg xmlns="http://www.w3.org/2000/svg" width="400" height="248" viewBox="-2 -3 400 248" role="img" aria-labelledby="title desc">',
     '<title id="title">' + name + "</title>",
     '<desc id="desc">' + escape(description) + "</desc>",
     '<defs><clipPath id="frame"><rect width="396" height="242" rx="8"/></clipPath></defs>',
