@@ -55,7 +55,7 @@
 </tr>
 </table>
 
-<p><a href="https://github.com/hoanghamhok/credit-risk-scoring">Credit scoring on Prosper loans</a> &nbsp;·&nbsp; <a href="https://github.com/hoanghamhok/pawn-dwh">Lending data warehouse</a> &nbsp;·&nbsp; <a href="https://github.com/hoanghamhok?tab=repositories">All repositories →</a></p>
+<p><a href="https://github.com/hoanghamhok/credit-risk-scoring">Credit scoring on Prosper loans</a> &nbsp;·&nbsp; <a href="https://github.com/hoanghamhok/pawn-dwh">Lending data warehouse</a> &nbsp;·&nbsp; <a href="https://github.com/hoanghamhok/API-Mock-Platform">Mock API server for OpenAPI specs</a> &nbsp;·&nbsp; <a href="https://github.com/hoanghamhok?tab=repositories">All repositories →</a></p>
 
 <details>
 <summary><img src="./assets/crt.svg" width="23" height="23" align="absmiddle" alt=""> &nbsp;<b>How does the rain in the banner work?</b></summary>
