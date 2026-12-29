@@ -1,6 +1,6 @@
 # GitHub Stats
 
-These cards use the [GitHub GraphQL API](https://docs.github.com/en/graphql). The [refresh workflow](https://github.com/hoanghamhok/hoanghamhok/actions/workflows/profile-stats.yml) runs daily and only commits changes when the displayed values change.
+These cards use the [GitHub GraphQL API](https://docs.github.com/en/graphql). The [refresh workflow](https://github.com/hoanghamhok/hoanghamhok/actions/workflows/profile-stats.yml) runs on demand and only commits changes when the displayed values change.
 
 | Metric | Count | Scope |
 | --- | ---: | --- |
