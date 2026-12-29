@@ -1,0 +1,44 @@
+name: Refresh pixel stats
+
+on:
+  schedule:
+    - cron: '23 21 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'stats/*.mjs'
+      - '.github/workflows/profile-stats.yml'
+
+permissions:
+  contents: write
+  pull-requests: read
+
+concurrency:
+  group: profile-stats
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'hoanghamhok/hoanghamhok' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Check aggregation and rendering
+        run: node --test stats/test.mjs
+      - name: Read public GitHub data and draw the cards
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node stats/main.mjs
+      - name: Publish changed cards
+        run: |
+          git add -- assets/github-stats.svg assets/top-languages.svg stats/README.md
+          if git diff --cached --quiet; then
+            echo "Cards are up to date."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh public profile stats"
+          git push origin HEAD:main
