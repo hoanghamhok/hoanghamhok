@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Quán phở bên kia đường · hoanghamhok</title>
+    <style>
+      body {
+        margin: 0;
+        display: grid;
+        min-height: 100vh;
+        place-items: center;
+        background: #0c121f;
+      }
+      canvas {
+        display: block;
+        max-width: 100%;
+        height: auto;
+        image-rendering: pixelated;
+      }
+    </style>
+  </head>
+  <body>
+    <canvas
+      width="1280"
+      height="448"
+      role="img"
+      aria-label="Đêm mưa, một người ngồi bên máy tính nhìn ra quán phở bên kia đường."
+    ></canvas>
+    <script src="./rain.js"></script>
+    <script>
+      const motion = matchMedia("(prefers-reduced-motion: reduce)");
+      let timer;
+      function play() {
+        clearInterval(timer);
+        paint(14 / 96);
+        if (!motion.matches && !document.hidden && !location.search.includes("still")) {
+          let frame = 14;
+          timer = setInterval(() => {
+            frame = (frame + 1) % 96;
+            paint(frame / 96);
+          }, 1000 / 12);
+        }
+      }
+      motion.addEventListener("change", play);
+      document.addEventListener("visibilitychange", play);
+      play();
+    </script>
+  </body>
+</html>
